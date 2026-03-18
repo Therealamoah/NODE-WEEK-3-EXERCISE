@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Register</title>
+</head>
+<body class="bg-gray-50 flex items-center justify-center min-h-screen">
+    <!-- ✅ Fixed: action="/form" (no .html) -->
+    <form action="/form" method="POST" class="bg-white p-8 rounded-2xl shadow-md w-full max-w-md">
+        <h2 class="text-2xl font-bold mb-6 text-center">REGISTER</h2>
+
+        <div class="mb-4">
+            <label for="name" class="block text-sm font-medium mb-1">Name</label>
+            <input type="text" name="name" id="name" placeholder="Enter your name"
+                class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-black">
+        </div>
+
+        <div class="mb-4">
+            <label for="email" class="block text-sm font-medium mb-1">Email</label>
+            <input type="email" name="email" id="email" placeholder="Enter your email"
+                class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-black">
+        </div>
+
+        <div class="mb-6">
+            <label for="password" class="block text-sm font-medium mb-1">Password</label>
+            <input type="password" name="password" id="password" placeholder="Enter your password"
+                class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-black">
+        </div>
+
+        <button type="submit"
+            class="w-full bg-black text-white py-2 rounded-lg hover:bg-gray-800 transition">Submit</button>
+    </form>
+</body>
+</html>
